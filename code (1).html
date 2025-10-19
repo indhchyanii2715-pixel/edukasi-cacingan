@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petualangan Cacing Pemberani - Edukasi Cacingan</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        .cartoon {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .cartoon img {
+            max-width: 200px;
+            border-radius: 10px;
+        }
+        .quiz {
+            margin: 20px 0;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+        }
+        .animate {
+            animation: wiggle 1s infinite;
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-5deg); }
+            75% { transform: rotate(5deg); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Petualangan Cacing Pemberani!</h1>
+        <p>Pelajari tentang cacingan dengan cara seru dan kreatif!</p>
+    </header>
+    
+    <div class="container">
+        <section id="intro">
+            <h2>Apa Itu Cacingan?</h2>
+            <div class="cartoon">
+                <img src="https://via.placeholder.com/200x150?text=Cacing+Kartun" alt="Cacing kartun yang lucu">
+                <p class="animate">Halo, aku Cacing Pemberani! Aku suka main di perut, tapi aku bisa dikalahkan dengan kebersihan!</p>
+            </div>
+            <p>Cacingan adalah penyakit yang disebabkan oleh cacing kecil yang masuk ke tubuh kita. Mereka bisa membuat perut sakit, mual, atau bahkan membuat kita kurus. Tapi jangan takut! Kita bisa mencegahnya dengan cara sederhana.</p>
+        </section>
+        
+        <section id="gejala">
+            <h2>Gejala Cacingan</h2>
+            <ul>
+                <li>Perut sakit atau mules</li>
+                <li>Mual atau muntah</li>
+                <li>Berkurangnya nafsu makan</li>
+                <li>Badan lemas</li>
+            </ul>
+            <p>Jika kamu merasa seperti ini, ceritakan ke orang tua atau dokter ya!</p>
+        </section>
+        
+        <section id="pencegahan">
+            <h2>Cara Mencegah Cacingan</h2>
+            <div class="cartoon">
+                <img src="https://via.placeholder.com/200x150?text=Cuci+Tangan" alt="Anak cuci tangan">
+            </div>
+            <ul>
+                <li>Cuci tangan dengan sabun sebelum makan dan setelah dari toilet.</li>
+                <li>Jangan makan makanan yang jatuh ke tanah.</li>
+                <li>Potong kuku pendek dan bersih.</li>
+                <li>Minum air bersih dan makan sayur yang dicuci.</li>
+            </ul>
+            <p>Ingat, kebersihan adalah senjata utama melawan Cacing Pemberani!</p>
+        </section>
+        
+        <section id="quiz" class="quiz">
+            <h2>Kuis Seru!</h2>
+            <p>Jawab pertanyaan ini untuk dapat poin!</p>
+            <p>Pertanyaan: Apa yang harus kita lakukan sebelum makan? <button onclick="checkAnswer('cuci tangan')">Cuci Tangan</button> <button onclick="checkAnswer('tidur')">Tidur</button></p>
+            <p id="result"></p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Dibuat untuk edukasi anak-anak. Konsultasikan kesehatan ke dokter. © 2023</p>
+    </footer>
+    
+    <script>
+        function checkAnswer(answer) {
+            const result = document.getElementById('result');
+            if (answer === 'cuci tangan') {
+                result.innerHTML = 'Benar! Kamu pemberani seperti Cacing Pemberani! 🎉';
+                result.style.color = 'green';
+            } else {
+                result.innerHTML = 'Coba lagi! Cuci tangan itu penting!';
+                result.style.color = 'red';
+            }
+        }
+    </script>
+</body>
+</html>
